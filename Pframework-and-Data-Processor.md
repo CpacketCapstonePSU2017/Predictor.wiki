@@ -33,7 +33,7 @@ The data can be stored:
 
 
 ## Data Processor 
-(data_processor.py) works with getting the data you need for running 
+`data_processor.py` works with getting the data you need for running 
 the predictions or adding a new Access Points to InfluxDB (or any other data you need).
 It can:
 - pull the data from DB to `predictor_resources` folder as .csv file.
