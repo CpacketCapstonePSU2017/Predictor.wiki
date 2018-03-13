@@ -4,11 +4,11 @@ PFramework (`pframework.py`) is a menu selector that allows to work with multipl
 
     |
 
-    model_name          folder dedicated to a model
+    PModules          root folder for all models
 
  |
 
-PModules                root folder for all models
+                root folder for all models
 
     |
 
