@@ -6,8 +6,6 @@ PFramework (`pframework.py`) is a menu selector that allows to work with multipl
 
     PModules          root folder for all models
 
-
-
     |
 
     model_name          folder dedicated to a model
