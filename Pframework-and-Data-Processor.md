@@ -1,6 +1,11 @@
 ## PFramework 
 
 PFramework (`pframework.py`) is a menu selector that allows to work with multiple models. It relies on the given structure for models:
+
+    |
+
+    model_name          folder dedicated to a model
+
  |
 
 PModules                root folder for all models
