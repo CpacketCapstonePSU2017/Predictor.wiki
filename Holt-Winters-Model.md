@@ -8,8 +8,8 @@ Required Parameters:
 * Data_File
 
 ## Reference
-* **set_parameters()
-* **initial_trend()
-* **initial_seasonal_components(series, series_length)
-* **triple_exponential_smoothing(series, slen, alpha, beta, gamma, n_preds)
-* **call_model()
+* set_parameters()
+* initial_trend()
+* initial_seasonal_components(series, series_length)
+* triple_exponential_smoothing(series, slen, alpha, beta, gamma, n_preds)
+* call_model()
