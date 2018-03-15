@@ -1,12 +1,18 @@
-Required Parameters:
-* Series
-* Number of Predictions
-* Number of Training Weeks
-* Stride Length
-* Alpha
-* Beta
-* Gamma
-* Data_File
+## Required Parameters:
+* **Series**
+* **Number of Predictions**
+* **Number of Training Weeks**
+* **Stride Length**
+* **Alpha**
+* **Beta**
+* **Gamma**
+* **Data_File**
+
+## Source code location:
+_file/path/here_
+
+## Sample code:
+_sample code here_
 
 ## Reference
 * **set_parameters():** called by the PFramework to allow the user to update the default parameter values
