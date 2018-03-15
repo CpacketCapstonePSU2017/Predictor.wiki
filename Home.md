@@ -3,7 +3,7 @@
 _P1: Overall purpose and functionality of the predictor_
 
 ## Modules:
-List all the modules (all the other pages linked to in this wiki)
+_List all the modules (all the other pages linked to in this wiki)_
 * [**PFramework and Data Processor**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Pframework-and-Data-Processor)
 * [**Holt Winters Model**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Holt-Winters-Model)
 
