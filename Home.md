@@ -16,10 +16,10 @@ _List parameters here.  Example of formatting below._
 
 ### The predictor's required parameters for use depend on the model chosen.
 ### The current implemented models and their parameters are as follows:
-* **Simple Moving Average** (add link when this page is created)
+* **Simple Moving Average** _(add link when this page is created)_
 * [**Holt Winters**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Holt-Winters-Model)
-* **Exponential Smoothing** (add link when this page is created)
-* **LSTM** (add link when this page is created)
+* **Exponential Smoothing** _(add link when this page is created)_
+* **LSTM** _(add link when this page is created)_
 
 ## Output Details
 _output details here_
