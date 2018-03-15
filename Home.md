@@ -9,6 +9,8 @@ List all the modules (all the other pages linked to in this wiki)
 
 ## Parameters:
 
+_List parameters here.  Example of formatting below._
+
 * **Parameter**: Brief description of parameter.  Data type of the parameter (e.g. integer value).  Example of how a value for the parameter would be determined, if needed for clarity (for example, in the generator, it is explained that if work hours are from 8am-5pm, then the value assigned to the parameter work_hours would be 9).
    * **Default value**: default value here
 
