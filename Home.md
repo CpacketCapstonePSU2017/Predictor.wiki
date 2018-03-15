@@ -1,3 +1,26 @@
-Welcome to the Predictor wiki!
+# Welcome to the Predictor wiki!
 
-A blank initial main page
+_P1: Overall purpose and functionality of the predictor_
+
+## Modules:
+List all the modules (all the other pages linked to in this wiki)
+* [**PFramework and Data Processor**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Pframework-and-Data-Processor)
+* [**Holt Winters Model**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Holt-Winters-Model)
+
+## Parameters:
+
+* **Parameter**: Brief description of parameter.  Data type of the parameter (e.g. integer value).  Example of how a value for the parameter would be determined, if needed for clarity (for example, in the generator, it is explained that if work hours are from 8am-5pm, then the value assigned to the parameter work_hours would be 9).
+   * **Default value**: default value here
+
+### The predictor's required parameters for use depend on the model chosen.
+### The current implemented models and their parameters are as follows:
+* **Simple Moving Average** (add link when this page is created)
+* [**Holt Winters**](https://github.com/CpacketCapstonePSU2017/Predictor/wiki/Holt-Winters-Model)
+* **Exponential Smoothing** (add link when this page is created)
+* **LSTM** (add link when this page is created)
+
+## Output Details
+_output details here_
+
+## Sample Script
+_sample script here_
