@@ -1,3 +1,5 @@
+_P1: Description of how the Holt Winters model works and what it will output._
+
 ## Required Parameters:
 * **Series**
 * **Number of Predictions**
